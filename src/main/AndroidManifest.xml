@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- PathKit library — no permissions required beyond network access,
+         which apps already declare. Clipboard reads use the standard
+         ClipboardManager API; no permission needed at the library level. -->
+</manifest>
